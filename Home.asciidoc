@@ -1,4 +1,5 @@
 
+''' vba:aaa.vba
 Option Explicit
 
 Sub Macro1()
@@ -86,3 +87,4 @@ Public Sub changeReferenceStyle()
   
   
 End Sub
+'''
